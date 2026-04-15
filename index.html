@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visceral Fat Loss Guide — Active Men 70+</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2e44;
+    --teal: #2a7d6f;
+    --teal-light: #3a9e8e;
+    --amber: #d4890a;
+    --amber-light: #f0a820;
+    --cream: #f8f5ef;
+    --warm-white: #fdfaf5;
+    --text-primary: #1a2424;
+    --text-secondary: #3d5050;
+    --border: #d8cfc0;
+    --card-bg: #ffffff;
+    --highlight: #e8f5f2;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 20px;
+    line-height: 1.75;
+    background: var(--cream);
+    color: var(--text-primary);
+  }
+
+  /* HEADER */
+  header {
+    background: var(--navy);
+    color: white;
+    padding: 48px 40px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(42,125,111,0.25);
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: 60px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(212,137,10,0.15);
+  }
+  .header-inner { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; }
+  .header-tag {
+    display: inline-block;
+    background: var(--teal);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 4px;
+    margin-bottom: 18px;
+  }
+  header h1 {
+    font-family: 'Lora', serif;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+  header p {
+    font-size: 20px;
+    color: rgba(255,255,255,0.8);
+    max-width: 640px;
+  }
+  .disclaimer {
+    margin-top: 20px;
+    background: rgba(212,137,10,0.2);
+    border-left: 4px solid var(--amber-light);
+    padding: 14px 18px;
+    border-radius: 0 6px 6px 0;
+    font-size: 17px;
+    color: rgba(255,255,255,0.9);
+    max-width: 700px;
+  }
+
+  /* NAV TABS */
+  .tab-bar {
+    background: var(--navy);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 0 40px;
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    max-width: 100%;
+  }
+  .tab-bar::-webkit-scrollbar { height: 4px; }
+  .tab-bar::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 2px; }
+
+  .tab-btn {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.6);
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 16px 22px;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    transition: all 0.2s;
+    letter-spacing: 0.3px;
+  }
+  .tab-btn:hover { color: white; }
+  .tab-btn.active {
+    color: var(--amber-light);
+    border-bottom-color: var(--amber-light);
+  }
+
+  /* CONTENT */
+  .content-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 32px 80px;
+  }
+
+  .tab-panel { display: none; animation: fadeIn 0.3s ease; }
+  .tab-panel.active { display: block; }
+
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* SECTION HEADINGS */
+  h2 {
+    font-family: 'Lora', serif;
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 10px;
+    line-height: 1.25;
+  }
+  h3 {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    color: var(--teal);
+    margin: 32px 0 12px;
+  }
+  h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 20px 0 8px;
+  }
+  p { margin-bottom: 18px; color: var(--text-secondary); font-size: 20px; }
+  strong { color: var(--text-primary); font-weight: 700; }
+
+  .lead {
+    font-size: 22px;
+    color: var(--text-secondary);
+    border-left: 4px solid var(--teal);
+    padding-left: 20px;
+    margin-bottom: 32px;
+    line-height: 1.6;
+  }
+
+  /* CARDS */
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  .card.highlight { background: var(--highlight); border-color: var(--teal-light); }
+  .card.warning { background: #fff8ec; border-color: var(--amber); }
+
+  /* KEY FINDING BOX */
+  .finding-box {
+    background: var(--navy);
+    color: white;
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin: 28px 0;
+  }
+  .finding-box .label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--amber-light);
+    margin-bottom: 10px;
+  }
+  .finding-box p { color: rgba(255,255,255,0.9); font-size: 20px; margin: 0; }
+
+  /* TABLES */
+  .table-wrap { overflow-x: auto; margin: 20px 0 28px; }
+  table { width: 100%; border-collapse: collapse; font-size: 19px; }
+  thead { background: var(--navy); color: white; }
+  th { padding: 14px 18px; text-align: left; font-weight: 600; font-size: 17px; letter-spacing: 0.3px; }
+  td { padding: 13px 18px; border-bottom: 1px solid var(--border); color: var(--text-secondary); }
+  tr:nth-child(even) td { background: var(--cream); }
+  tr:last-child td { border-bottom: none; }
+
+  /* LISTS */
+  ul, ol { padding-left: 28px; margin-bottom: 18px; }
+  li { font-size: 20px; color: var(--text-secondary); margin-bottom: 10px; line-height: 1.65; }
+  li strong { color: var(--text-primary); }
+
+  /* CHECKLIST */
+  .checklist { list-style: none; padding: 0; }
+  .checklist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .checklist li:last-child { border-bottom: none; }
+  .check-icon {
+    width: 28px; height: 28px;
+    background: var(--teal);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .check-icon svg { width: 14px; height: 14px; stroke: white; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* MEAL ACCORDION */
+  .meal-day {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 14px;
+    overflow: hidden;
+  }
+  .meal-day-header {
+    background: var(--card-bg);
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+  }
+  .meal-day-header:hover { background: var(--highlight); }
+  .meal-day-header h4 { margin: 0; font-size: 20px; }
+  .meal-day-header .protein-badge {
+    background: var(--teal);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 20px;
+  }
+  .chevron {
+    width: 22px; height: 22px;
+    stroke: var(--teal); fill: none;
+    stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+    transition: transform 0.25s;
+    flex-shrink: 0;
+    margin-left: 12px;
+  }
+  .meal-day.open .chevron { transform: rotate(180deg); }
+  .meal-day-body {
+    display: none;
+    padding: 0 24px 20px;
+    background: var(--warm-white);
+    border-top: 1px solid var(--border);
+  }
+  .meal-day.open .meal-day-body { display: block; }
+  .meal-row {
+    display: flex;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: flex-start;
+  }
+  .meal-row:last-child { border-bottom: none; }
+  .meal-label {
+    font-weight: 700;
+    color: var(--navy);
+    min-width: 120px;
+    font-size: 18px;
+  }
+  .meal-desc { color: var(--text-secondary); font-size: 19px; }
+  .meal-protein { color: var(--teal); font-weight: 700; font-size: 17px; white-space: nowrap; margin-left: auto; padding-left: 12px; }
+
+  /* PROGRESS TRACKER */
+  .tracker-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 24px 0;
+  }
+  .tracker-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+  }
+  .tracker-card .tracker-label { font-size: 17px; color: var(--text-secondary); margin-bottom: 8px; }
+  .tracker-card input[type="number"] {
+    width: 100%;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 24px;
+    font-family: 'Source Sans 3', sans-serif;
+    text-align: center;
+    color: var(--navy);
+    font-weight: 700;
+    transition: border-color 0.2s;
+    margin-bottom: 6px;
+  }
+  .tracker-card input:focus { outline: none; border-color: var(--teal); }
+  .tracker-card .unit { font-size: 16px; color: var(--text-secondary); }
+
+  .tracker-btn {
+    display: block;
+    width: 100%;
+    background: var(--teal);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 19px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.2s;
+    letter-spacing: 0.3px;
+  }
+  .tracker-btn:hover { background: var(--teal-light); }
+  .tracker-result {
+    margin-top: 20px;
+    padding: 20px;
+    background: var(--highlight);
+    border-radius: 10px;
+    display: none;
+    border: 1px solid var(--teal-light);
+  }
+  .tracker-result p { margin: 0; font-size: 20px; color: var(--text-primary); }
+
+  /* SOURCES */
+  .source-list { list-style: none; padding: 0; }
+  .source-list li {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .source-num {
+    background: var(--navy);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    min-width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* DIVIDER */
+  .divider { border: none; border-top: 2px solid var(--border); margin: 32px 0; }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 28px;
+    font-size: 16px;
+  }
+
+  /* FONT SIZE TOGGLE */
+  .font-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    float: right;
+    margin-top: 8px;
+  }
+  .font-btn {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 17px;
+    cursor: pointer;
+    font-family: 'Source Sans 3', sans-serif;
+    transition: background 0.2s;
+  }
+  .font-btn:hover { background: rgba(255,255,255,0.25); }
+  .font-label { color: rgba(255,255,255,0.7); font-size: 16px; }
+
+  @media (max-width: 600px) {
+    header { padding: 32px 20px 28px; }
+    header h1 { font-size: 30px; }
+    .content-wrapper { padding: 24px 16px 60px; }
+    .tab-bar { padding: 0 10px; }
+    .tab-btn { font-size: 15px; padding: 14px 14px; }
+    .tracker-grid { grid-template-columns: 1fr; }
+    h2 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
+      <div>
+        <div class="header-tag">Evidence-Based Health Guide</div>
+        <h1>Visceral Fat Loss<br>for Active Men 70+</h1>
+        <p>A complete exercise and nutrition guide — backed by clinical research, written for real life.</p>
+      </div>
+      <div class="font-controls">
+        <span class="font-label">Text Size</span>
+        <button class="font-btn" onclick="changeFontSize(-2)">A−</button>
+        <button class="font-btn" onclick="changeFontSize(2)">A+</button>
+      </div>
+    </div>
+    <div class="disclaimer">
+      ⚠️ <strong>Important:</strong> Always consult your physician before starting a new exercise or nutrition program, especially if you have cardiovascular concerns, joint issues, or take medications.
+    </div>
+  </div>
+</header>
+
+<nav class="tab-bar">
+  <button class="tab-btn active" onclick="showTab('overview', this)">Overview</button>
+  <button class="tab-btn" onclick="showTab('exercise', this)">Exercise Plan</button>
+  <button class="tab-btn" onclick="showTab('nutrition', this)">Nutrition Plan</button>
+  <button class="tab-btn" onclick="showTab('meals', this)">Meal Plan</button>
+  <button class="tab-btn" onclick="showTab('supplements', this)">Supplements</button>
+  <button class="tab-btn" onclick="showTab('tracker', this)">My Tracker</button>
+  <button class="tab-btn" onclick="showTab('sources', this)">Sources</button>
+</nav>
+
+<div class="content-wrapper">
+
+  <!-- OVERVIEW TAB -->
+  <div id="tab-overview" class="tab-panel active">
+    <h2>Why Visceral Fat Matters After 70</h2>
+    <p class="lead">Visceral fat — the fat deep inside your abdomen surrounding your organs — is not just a cosmetic concern. It's the most metabolically dangerous type of fat at any age, and especially after 70.</p>
+
+    <div class="card highlight">
+      <h4>What Is Visceral Fat?</h4>
+      <p>Visceral fat wraps around internal organs including your heart, kidneys, and liver. Unlike the fat you can pinch under your skin, you can't see or feel it — but it's strongly linked to cardiovascular disease, type 2 diabetes, high blood pressure, and early mortality.</p>
+    </div>
+
+    <h3>The Critical Balance at Your Age</h3>
+    <p>Here's what makes reducing visceral fat at 70+ different from younger adults: <strong>muscle preservation must be a co-equal goal.</strong> Losing fat too aggressively without protecting muscle accelerates sarcopenia (age-related muscle loss) and increases frailty risk.</p>
+
+    <div class="finding-box">
+      <div class="label">Key Research Finding</div>
+      <p>A 1-year intervention combining weight loss and exercise in adults with a mean age of 70 produced a 9% reduction in body weight along with improved physical performance — and diet alone or exercise alone were each significantly less effective than the combination.</p>
+    </div>
+
+    <h3>The Three-Pronged Strategy</h3>
+    <ul class="checklist">
+      <li>
+        <div class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div><strong>Combined aerobic + resistance training</strong> — the most powerful combination for reducing visceral fat in older adults</div>
+      </li>
+      <li>
+        <div class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div><strong>Modest caloric deficit (300–500 calories/day)</strong> — aggressive restriction accelerates muscle loss at this age</div>
+      </li>
+      <li>
+        <div class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div><strong>High protein intake (1.4–1.6g per kg of body weight)</strong> — older muscles require more protein to respond to exercise</div>
+      </li>
+    </ul>
+
+    <h3>Realistic Expectations</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Timeframe</th><th>Realistic Goal</th></tr></thead>
+        <tbody>
+          <tr><td>4 weeks</td><td>1–3 lbs lost; noticeable energy improvement</td></tr>
+          <tr><td>8 weeks</td><td>Waist circumference down 1–2 inches</td></tr>
+          <tr><td>12 weeks</td><td>Meaningful visceral fat reduction; measurable strength gains</td></tr>
+          <tr><td>6 months</td><td>7–10% body weight reduction possible with consistency</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card warning">
+      <h4>⚠️ Key Risks to Watch</h4>
+      <ul>
+        <li><strong>Joint stress:</strong> Prioritize form over weight; use machines over free weights where balance is a concern</li>
+        <li><strong>Recovery time:</strong> At 70+, muscles need 48–72 hours between heavy sessions</li>
+        <li><strong>Kidney health:</strong> High protein intake should be discussed with your doctor if you have any kidney history</li>
+        <li><strong>Medications:</strong> Some BP meds, diuretics, and statins affect exercise response — physician clearance is essential</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EXERCISE TAB -->
+  <div id="tab-exercise" class="tab-panel">
+    <h2>Exercise Plan</h2>
+    <p class="lead">Research is clear: <strong>combination training</strong> (aerobic + resistance) reduces visceral fat far more effectively than either alone. And intensity matters — higher intensity cardio is what specifically targets visceral fat.</p>
+
+    <div class="finding-box">
+      <div class="label">Clinical Trial Results</div>
+      <p>In a randomized controlled trial of obese older adults, visceral fat decreased <strong>36%</strong> in the combination training group vs. only 19–21% in aerobic-only or resistance-only groups. Insulin sensitivity improved 86% vs. 39–50% in single-modality groups.</p>
+    </div>
+
+    <h3>Weekly Schedule (4–5 Days)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Day</th><th>Type</th><th>Duration</th><th>Focus</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Monday</strong></td><td>Resistance</td><td>45–60 min</td><td>Lower body compound movements</td></tr>
+          <tr><td><strong>Tuesday</strong></td><td>Cardio (moderate-high)</td><td>40–50 min</td><td>Treadmill, bike, or elliptical</td></tr>
+          <tr><td><strong>Wednesday</strong></td><td>Rest or light walk</td><td>20–30 min</td><td>Active recovery</td></tr>
+          <tr><td><strong>Thursday</strong></td><td>Resistance</td><td>45–60 min</td><td>Upper body + core</td></tr>
+          <tr><td><strong>Friday</strong></td><td>Cardio (higher intensity)</td><td>35–45 min</td><td>Intervals or circuit</td></tr>
+          <tr><td><strong>Saturday</strong></td><td>Resistance or combo</td><td>45 min</td><td>Full body or functional</td></tr>
+          <tr><td><strong>Sunday</strong></td><td>Full rest</td><td>—</td><td>Recovery is essential</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Resistance Training Protocol</h3>
+    <p>Work at <strong>70–85% of your one-rep maximum</strong>. This is the range proven safe and effective in older adults. If you're unsure, a good rule of thumb: the last 2–3 reps of each set should feel genuinely challenging.</p>
+
+    <p><strong>Format:</strong> 3 sets × 10–12 reps | Rest 90 seconds between sets | Progress weight every 2–3 weeks</p>
+
+    <div class="card">
+      <h4>Lower Body (Monday / Saturday)</h4>
+      <ul>
+        <li><strong>Leg press</strong> — primary quad and glute driver, low joint stress</li>
+        <li><strong>Goblet squat</strong> — functional movement, great for balance</li>
+        <li><strong>Seated leg curl</strong> — hamstring isolation, easy on knees</li>
+        <li><strong>Standing calf raise</strong> — supports ankle stability and circulation</li>
+        <li><strong>Step-ups</strong> (with or without dumbbells) — functional lower body strength</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Upper Body (Thursday)</h4>
+      <ul>
+        <li><strong>Seated cable row</strong> — back strength, posture support</li>
+        <li><strong>Dumbbell chest press</strong> (flat or incline bench)</li>
+        <li><strong>Lat pulldown</strong> — upper back and shoulder health</li>
+        <li><strong>Dumbbell shoulder press</strong> (seated for stability)</li>
+        <li><strong>Farmer's carry</strong> — grip, core, and full-body stability</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Core (Every session — 10 minutes)</h4>
+      <p style="margin-bottom:10px;"><em>Avoid sit-ups and crunches — poor return on investment and high injury risk at this age.</em></p>
+      <ul>
+        <li><strong>Plank</strong> — 3 × 20–40 seconds</li>
+        <li><strong>Dead bug</strong> — slow and controlled, excellent core stability</li>
+        <li><strong>Pallof press</strong> (cable or band) — anti-rotation core strength</li>
+      </ul>
+    </div>
+
+    <h3>Cardio Protocol</h3>
+    <p>Target <strong>Zone 2 most of the time, with Zone 3–4 efforts twice per week.</strong> High-intensity work is what specifically targets visceral fat — but it must be balanced with recovery.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Zone</th><th>Heart Rate (est. age 70)</th><th>Feel</th><th>How Often</th></tr></thead>
+        <tbody>
+          <tr><td>Zone 2</td><td>90–105 bpm</td><td>Can hold a conversation</td><td>3× per week, 40–50 min</td></tr>
+          <tr><td>Zone 3</td><td>105–120 bpm</td><td>Breathing harder, can say short phrases</td><td>Mix into Zone 2 sessions</td></tr>
+          <tr><td>Zone 4</td><td>120–135 bpm</td><td>Challenging — not sustainable</td><td>Intervals only, 2× per week</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card highlight">
+      <h4>Sample Interval Session (Treadmill or Bike)</h4>
+      <ol>
+        <li>5 min warm-up at easy pace</li>
+        <li>2 min elevated effort (Zone 3–4) + 2 min recovery × 6–8 rounds</li>
+        <li>5 min cool-down</li>
+      </ol>
+      <p style="margin-top:12px; margin-bottom:0;">Total: ~35–40 minutes. Adjust intensity — these should feel demanding but never dangerous.</p>
+    </div>
+
+    <div class="card warning">
+      <h4>⚠️ Safety First</h4>
+      <ul>
+        <li>Always warm up 5–10 minutes before resistance or high-intensity work</li>
+        <li>If you feel chest pain, dizziness, or unusual shortness of breath — stop immediately and seek medical attention</li>
+        <li>Skip the heavy session if you're sick, severely fatigued, or haven't slept well — recovery matters more at 70+ than pushing through</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- NUTRITION TAB -->
+  <div id="tab-nutrition" class="tab-panel">
+    <h2>Nutrition Plan</h2>
+    <p class="lead">At 70+, protein is your #1 nutritional priority. Your muscles are significantly more resistant to the anabolic signal from food — meaning you need both <em>more</em> protein and <em>larger doses</em> per meal than younger adults.</p>
+
+    <div class="finding-box">
+      <div class="label">The Anabolic Resistance Problem</div>
+      <p>Research shows men in their 70s need <strong>0.4g of protein per kg of body weight per meal</strong> to trigger muscle repair — that's roughly 30–40g per meal. Men in their 20s only need half that. This is why spreading protein across 3 substantial meals matters.</p>
+    </div>
+
+    <h3>Daily Protein Targets</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Scenario</th><th>g/kg/day</th><th>Daily total (180 lb / 82 kg man)</th></tr></thead>
+        <tbody>
+          <tr><td>Maintenance, low activity</td><td>1.0–1.2</td><td>82–98g</td></tr>
+          <tr><td>Active + fat loss goal</td><td>1.4–1.6</td><td>115–130g</td></tr>
+          <tr><td>Resistance training + caloric deficit</td><td>1.6–2.0</td><td>130–165g</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card highlight">
+      <h4>For an Active Gym-Going 70-Year-Old Man</h4>
+      <p>Target <strong>130–140g of protein per day</strong>, spread across 3 meals of approximately <strong>35–45g each.</strong> This accounts for anabolic resistance and the caloric deficit needed for fat loss.</p>
+    </div>
+
+    <h3>Caloric Deficit</h3>
+    <ul>
+      <li>Target a <strong>modest deficit of 300–500 calories per day</strong> — never more than 750</li>
+      <li>Aggressive calorie restriction at this age accelerates muscle loss and fatigue</li>
+      <li>Slow and steady is both safer and more sustainable</li>
+    </ul>
+
+    <h3>Best Protein Sources</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Food</th><th>Serving</th><th>Protein</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Chicken breast</td><td>6 oz cooked</td><td>~42g</td><td>Lean, versatile, affordable</td></tr>
+          <tr><td>Salmon</td><td>6 oz cooked</td><td>~40g</td><td>Also provides omega-3s</td></tr>
+          <tr><td>Lean ground beef (90/10)</td><td>6 oz cooked</td><td>~40g</td><td>Good iron source</td></tr>
+          <tr><td>Canned tuna</td><td>1 can (5 oz)</td><td>~30g</td><td>Convenient, high protein</td></tr>
+          <tr><td>Greek yogurt (plain)</td><td>1 cup</td><td>~20–23g</td><td>Also provides calcium</td></tr>
+          <tr><td>Cottage cheese</td><td>1 cup</td><td>~25–28g</td><td>Slow-digesting, great before bed</td></tr>
+          <tr><td>Eggs (whole)</td><td>3 large</td><td>~18g</td><td>Complete amino acid profile</td></tr>
+          <tr><td>Whey protein shake</td><td>1 scoop</td><td>~24–26g</td><td>Fast post-workout option</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Foods to Emphasize</h3>
+    <ul>
+      <li><strong>Lean proteins:</strong> Chicken, fish, eggs, Greek yogurt, cottage cheese, lean beef, turkey</li>
+      <li><strong>Anti-inflammatory fats:</strong> Salmon, sardines, olive oil, avocado, walnuts</li>
+      <li><strong>Fiber-rich carbs:</strong> Oats, sweet potato, legumes, brown rice, quinoa</li>
+      <li><strong>Vegetables:</strong> Dark leafy greens, broccoli, peppers, tomatoes — eat generously</li>
+    </ul>
+
+    <h3>Foods to Limit</h3>
+    <ul>
+      <li>Refined carbohydrates: white bread, pastries, sugary drinks, white rice</li>
+      <li>Ultra-processed foods and fast food</li>
+      <li><strong>Alcohol</strong> — significantly impairs visceral fat reduction; limit to 1 drink/day maximum</li>
+      <li>High-sodium processed meats (bacon, deli meats daily)</li>
+    </ul>
+
+    <h3>Key Micronutrients for Men 70+</h3>
+    <div class="card">
+      <ul>
+        <li><strong>Vitamin D:</strong> Most men 70+ are deficient. Supports muscle function and testosterone. Get tested; supplement 1,000–2,000 IU/day if low.</li>
+        <li><strong>Magnesium:</strong> Important for muscle contraction and sleep quality. Found in leafy greens, nuts, and legumes.</li>
+        <li><strong>Calcium:</strong> Bone density protection alongside weight training. Dairy, leafy greens, fortified foods.</li>
+        <li><strong>Omega-3 fatty acids:</strong> Anti-inflammatory; supports muscle protein synthesis in older adults.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- MEAL PLAN TAB -->
+  <div id="tab-meals" class="tab-panel">
+    <h2>7-Day Meal Plan</h2>
+    <p class="lead">Each day targets approximately <strong>1,800–2,100 calories</strong> and <strong>130–140g protein</strong>. Click any day to see the full menu.</p>
+
+    <div class="card" style="margin-bottom:28px;">
+      <strong>Daily targets (180 lb / 82 kg active man):</strong>
+      ~1,900 kcal &nbsp;|&nbsp; 130–140g protein &nbsp;|&nbsp; 150–180g carbs &nbsp;|&nbsp; 60–70g fat
+    </div>
+
+    <!-- Day 1 -->
+    <div class="meal-day open" id="day1">
+      <div class="meal-day-header" onclick="toggleMeal('day1')">
+        <h4>Monday</h4>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="protein-badge">~130g protein</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+      <div class="meal-day-body">
+        <div class="meal-row">
+          <span class="meal-label">Breakfast</span>
+          <span class="meal-desc">3 whole eggs + 2 egg whites scrambled, 1 cup plain Greek yogurt, 1 cup blueberries</span>
+          <span class="meal-protein">~45g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Lunch</span>
+          <span class="meal-desc">6 oz grilled chicken breast, 1 cup cooked quinoa, large mixed green salad with olive oil and lemon</span>
+          <span class="meal-protein">~42g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Snack</span>
+          <span class="meal-desc">Whey protein shake (1 scoop) + 1 banana — take within 1 hour of gym session</span>
+          <span class="meal-protein">~26g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Dinner</span>
+          <span class="meal-desc">6 oz baked salmon, roasted sweet potato, steamed broccoli with olive oil</span>
+          <span class="meal-protein">~40g</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="meal-day" id="day2">
+      <div class="meal-day-header" onclick="toggleMeal('day2')">
+        <h4>Tuesday</h4>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="protein-badge">~124g protein</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+      <div class="meal-day-body">
+        <div class="meal-row">
+          <span class="meal-label">Breakfast</span>
+          <span class="meal-desc">1 cup cottage cheese, sliced strawberries, 1 oz walnuts, drizzle of honey</span>
+          <span class="meal-protein">~28g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Lunch</span>
+          <span class="meal-desc">5 oz turkey breast on whole wheat wrap, avocado, spinach, tomato, mustard</span>
+          <span class="meal-protein">~38g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Snack</span>
+          <span class="meal-desc">2 hard-boiled eggs + 1 oz almonds</span>
+          <span class="meal-protein">~16g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Dinner</span>
+          <span class="meal-desc">6 oz lean ground beef stir fry with mixed vegetables, 3/4 cup brown rice, low-sodium soy sauce</span>
+          <span class="meal-protein">~42g</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 3 -->
+    <div class="meal-day" id="day3">
+      <div class="meal-day-header" onclick="toggleMeal('day3')">
+        <h4>Wednesday (Rest Day — slightly lower calories)</h4>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="protein-badge">~120g protein</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+      <div class="meal-day-body">
+        <div class="meal-row">
+          <span class="meal-label">Breakfast</span>
+          <span class="meal-desc">Oatmeal (1 cup dry oats) with 1 scoop vanilla whey stirred in, topped with banana slices</span>
+          <span class="meal-protein">~30g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Lunch</span>
+          <span class="meal-desc">Large can of tuna (5 oz) mixed with Greek yogurt (instead of mayo), celery, onion, served on whole grain crackers</span>
+          <span class="meal-protein">~40g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Snack</span>
+          <span class="meal-desc">1 cup plain Greek yogurt + a handful of mixed berries</span>
+          <span class="meal-protein">~20g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Dinner</span>
+          <span class="meal-desc">6 oz baked cod or tilapia, roasted asparagus and zucchini, 1/2 cup lentils</span>
+          <span class="meal-protein">~38g</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 4 -->
+    <div class="meal-day" id="day4">
+      <div class="meal-day-header" onclick="toggleMeal('day4')">
+        <h4>Thursday</h4>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="protein-badge">~132g protein</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+      <div class="meal-day-body">
+        <div class="meal-row">
+          <span class="meal-label">Breakfast</span>
+          <span class="meal-desc">3-egg omelet with spinach, mushrooms, and 1 oz shredded cheese; 1 slice whole grain toast</span>
+          <span class="meal-protein">~28g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Lunch</span>
+          <span class="meal-desc">6 oz grilled shrimp, 1 cup cooked brown rice, large side salad with olive oil</span>
+          <span class="meal-protein">~36g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Snack</span>
+          <span class="meal-desc">Protein shake + 1 apple — post-workout within 60 minutes</span>
+          <span class="meal-protein">~26g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Dinner</span>
+          <span class="meal-desc">6 oz sirloin steak (grilled), roasted Brussels sprouts and carrots, small baked potato</span>
+          <span class="meal-protein">~42g</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 5 -->
+    <div class="meal-day" id="day5">
+      <div class="meal-day-header" onclick="toggleMeal('day5')">
+        <h4>Friday</h4>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="protein-badge">~128g protein</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+      <div class="meal-day-body">
+        <div class="meal-row">
+          <span class="meal-label">Breakfast</span>
+          <span class="meal-desc">Smoothie: 1 scoop whey protein, 1 cup whole milk or unsweetened almond milk, 1/2 cup oats, 1 banana, 1 tbsp peanut butter</span>
+          <span class="meal-protein">~35g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Lunch</span>
+          <span class="meal-desc">Chicken Caesar salad — 6 oz chicken, romaine, light Caesar dressing, 2 tbsp parmesan, whole grain croutons</span>
+          <span class="meal-protein">~44g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Snack</span>
+          <span class="meal-desc">1/2 cup cottage cheese + a few cherry tomatoes</span>
+          <span class="meal-protein">~14g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Dinner</span>
+          <span class="meal-desc">6 oz baked salmon with herbs, roasted sweet potato, steamed green beans</span>
+          <span class="meal-protein">~40g</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 6 -->
+    <div class="meal-day" id="day6">
+      <div class="meal-day-header" onclick="toggleMeal('day6')">
+        <h4>Saturday</h4>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="protein-badge">~130g protein</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+      <div class="meal-day-body">
+        <div class="meal-row">
+          <span class="meal-label">Breakfast</span>
+          <span class="meal-desc">4-egg veggie scramble (bell peppers, onion, spinach) + 1 cup Greek yogurt with granola</span>
+          <span class="meal-protein">~42g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Lunch</span>
+          <span class="meal-desc">Turkey and avocado lettuce wrap (5 oz turkey), 1 cup tomato soup (low sodium)</span>
+          <span class="meal-protein">~36g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Snack</span>
+          <span class="meal-desc">2 hard-boiled eggs + 1 oz mixed nuts</span>
+          <span class="meal-protein">~16g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Dinner</span>
+          <span class="meal-desc">6 oz lean pork tenderloin, roasted fingerling potatoes, sautéed kale with garlic and olive oil</span>
+          <span class="meal-protein">~38g</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 7 -->
+    <div class="meal-day" id="day7">
+      <div class="meal-day-header" onclick="toggleMeal('day7')">
+        <h4>Sunday (Full Rest Day)</h4>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <span class="protein-badge">~118g protein</span>
+          <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+      <div class="meal-day-body">
+        <div class="meal-row">
+          <span class="meal-label">Breakfast</span>
+          <span class="meal-desc">Whole grain pancakes (made with protein powder) topped with fresh berries and a drizzle of honey</span>
+          <span class="meal-protein">~28g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Lunch</span>
+          <span class="meal-desc">Hearty chicken and vegetable soup (homemade or low sodium), whole grain roll</span>
+          <span class="meal-protein">~36g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Snack</span>
+          <span class="meal-desc">1 cup plain Greek yogurt + walnuts</span>
+          <span class="meal-protein">~20g</span>
+        </div>
+        <div class="meal-row">
+          <span class="meal-label">Dinner</span>
+          <span class="meal-desc">6 oz baked chicken thighs (skin removed), roasted root vegetables, quinoa salad with cucumber and lemon</span>
+          <span class="meal-protein">~40g</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPLEMENTS TAB -->
+  <div id="tab-supplements" class="tab-panel">
+    <h2>Supplement Guide</h2>
+    <p class="lead">Supplements are tools that support your diet and training — they don't replace them. These are the ones with strong evidence specifically for active men 70+.</p>
+
+    <div class="card warning">
+      <strong>Talk to your doctor before starting supplements</strong> — especially if you take blood thinners, blood pressure medication, or have kidney or liver conditions.
+    </div>
+
+    <div class="table-wrap" style="margin-top:24px;">
+      <table>
+        <thead><tr><th>Supplement</th><th>Evidence</th><th>Dose</th><th>Timing</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Whey Protein</strong></td>
+            <td>Strong</td>
+            <td>1–2 scoops (20–50g)</td>
+            <td>Within 60 min post-workout</td>
+            <td>Most effective protein source for muscle synthesis in older adults</td>
+          </tr>
+          <tr>
+            <td><strong>Creatine Monohydrate</strong></td>
+            <td>Strong</td>
+            <td>3–5g/day</td>
+            <td>Any time, consistent daily</td>
+            <td>Well-tolerated in elderly; supports strength and muscle mass. No loading phase needed.</td>
+          </tr>
+          <tr>
+            <td><strong>Vitamin D3</strong></td>
+            <td>Strong</td>
+            <td>1,000–2,000 IU</td>
+            <td>With a meal containing fat</td>
+            <td>Most men 70+ are deficient. Supports muscle function. Get blood levels tested.</td>
+          </tr>
+          <tr>
+            <td><strong>Omega-3 (Fish Oil)</strong></td>
+            <td>Moderate</td>
+            <td>2–3g EPA/DHA</td>
+            <td>With meals</td>
+            <td>Anti-inflammatory; may support muscle protein synthesis in older adults</td>
+          </tr>
+          <tr>
+            <td><strong>Magnesium</strong></td>
+            <td>Moderate</td>
+            <td>250–400mg</td>
+            <td>Evening, with food</td>
+            <td>Supports muscle contraction, sleep quality, and blood pressure</td>
+          </tr>
+          <tr>
+            <td><strong>Calcium + D3</strong></td>
+            <td>Moderate</td>
+            <td>500–600mg Ca</td>
+            <td>Split doses with meals</td>
+            <td>Important alongside weight training for bone density in older men</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>What to Skip</h3>
+    <ul>
+      <li><strong>Fat burners and thermogenics</strong> — stimulant-based; cardiovascular risk at 70+, poor evidence</li>
+      <li><strong>Testosterone boosters</strong> — very limited evidence; discuss actual testosterone testing with your doctor instead</li>
+      <li><strong>Extreme pre-workouts</strong> — high caffeine can elevate heart rate dangerously in older adults</li>
+    </ul>
+
+    <div class="card highlight">
+      <h4>Coffee Note</h4>
+      <p>1–2 cups of black coffee before a workout is a well-tolerated, evidence-backed performance enhancer — and it's free. Stick to before noon to avoid sleep disruption.</p>
+    </div>
+  </div>
+
+  <!-- TRACKER TAB -->
+  <div id="tab-tracker" class="tab-panel">
+    <h2>My Progress Tracker</h2>
+    <p class="lead">Track your weekly measurements here. The most meaningful markers for visceral fat reduction are waist circumference and gym performance — not just body weight.</p>
+
+    <div class="finding-box">
+      <div class="label">What to Track</div>
+      <p>Weigh yourself weekly (same time, same conditions). Measure waist at the navel. Track your main lifts. Energy levels and recovery quality are also meaningful signals at this age.</p>
+    </div>
+
+    <h3>Calculate Your Protein Target</h3>
+    <div class="card">
+      <div class="tracker-grid">
+        <div class="tracker-card">
+          <div class="tracker-label">Your weight</div>
+          <input type="number" id="weight-lbs" placeholder="180" min="100" max="400">
+          <div class="unit">pounds</div>
+        </div>
+        <div class="tracker-card">
+          <div class="tracker-label">Activity Level</div>
+          <select id="activity-level" style="width:100%; border:2px solid var(--border); border-radius:8px; padding:12px; font-size:20px; font-family:'Source Sans 3',sans-serif; color:var(--navy); margin-top:6px;">
+            <option value="1.4">Active (gym 4–5×/week)</option>
+            <option value="1.2">Moderate (gym 2–3×/week)</option>
+            <option value="1.6">Very active + deficit</option>
+          </select>
+        </div>
+      </div>
+      <button class="tracker-btn" onclick="calcProtein()">Calculate My Daily Protein Target</button>
+      <div class="tracker-result" id="protein-result">
+        <p id="protein-result-text"></p>
+      </div>
+    </div>
+
+    <h3>Weekly Measurements</h3>
+    <div class="card">
+      <div class="tracker-grid">
+        <div class="tracker-card">
+          <div class="tracker-label">Waist circumference</div>
+          <input type="number" id="waist" placeholder="42" min="20" max="80">
+          <div class="unit">inches (at navel)</div>
+        </div>
+        <div class="tracker-card">
+          <div class="tracker-label">Body weight</div>
+          <input type="number" id="bodyweight" placeholder="180" min="100" max="400">
+          <div class="unit">pounds</div>
+        </div>
+      </div>
+      <button class="tracker-btn" onclick="assessMeasurements()">Assess My Measurements</button>
+      <div class="tracker-result" id="measure-result">
+        <p id="measure-result-text"></p>
+      </div>
+    </div>
+
+    <h3>Progress Milestones</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Timeframe</th><th>Milestone to Aim For</th></tr></thead>
+        <tbody>
+          <tr><td>Week 2</td><td>Gym sessions feel consistent; energy improving</td></tr>
+          <tr><td>Week 4</td><td>1–3 lbs down; clothes fitting slightly looser</td></tr>
+          <tr><td>Week 8</td><td>Waist down 1–2 inches; noticeable strength gains</td></tr>
+          <tr><td>Week 12</td><td>Measurable visceral fat reduction; improved stamina</td></tr>
+          <tr><td>6 months</td><td>7–10% body weight reduction possible with consistency</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- SOURCES TAB -->
+  <div id="tab-sources" class="tab-panel">
+    <h2>Research Sources</h2>
+    <p class="lead">This guide is built on peer-reviewed research and guidance from major medical institutions. Key studies and sources are listed below.</p>
+
+    <ul class="source-list">
+      <li>
+        <span class="source-num">1</span>
+        <span><strong>Springer Nature / Bulletin of the National Research Centre (2025)</strong> — "The weight-loss paradox in older adults: balancing fat loss with muscle preservation." Covers resistance and aerobic training guidelines, protein, vitamin D, omega-3, and polyphenols for older adults.</span>
+      </li>
+      <li>
+        <span class="source-num">2</span>
+        <span><strong>Mayo Clinic</strong> — "Belly fat in men: Why weight loss matters." Overview of visceral fat risks, diet strategies, and exercise recommendations. mayoclinic.org</span>
+      </li>
+      <li>
+        <span class="source-num">3</span>
+        <span><strong>Journal of Clinical Investigation (2022)</strong> — "Metabolic changes in aging humans: current evidence and therapeutic strategies." Covers REE decline, body composition changes, omega-3s, and pharmacologic approaches for visceral fat in older men.</span>
+      </li>
+      <li>
+        <span class="source-num">4</span>
+        <span><strong>PubMed / Journals of Gerontology (2021)</strong> — "Effect of Aerobic or Resistance Exercise, or Both, on Intermuscular and Visceral Fat and Physical and Metabolic Function in Older Adults With Obesity While Dieting." Randomized controlled trial comparing exercise modalities.</span>
+      </li>
+      <li>
+        <span class="source-num">5</span>
+        <span><strong>NIH PMC — Current Obesity Reports</strong> — "Weight Management in Older Adults." Covers the LIFE study, Villareal's 1-year intervention data, and evidence for combined diet + exercise approaches.</span>
+      </li>
+      <li>
+        <span class="source-num">6</span>
+        <span><strong>NIH PMC — Journal of Gerontology (2011)</strong> — "Influence of Exercise Intensity on Abdominal Fat and Adiponectin in Elderly Adults." Randomized trial showing high-intensity cardio at 75% VO2peak reduced visceral fat by 39 cm² in 71-year-old adults.</span>
+      </li>
+      <li>
+        <span class="source-num">7</span>
+        <span><strong>NIH PMC — ESPEN Expert Group</strong> — "Protein intake and exercise for optimal muscle function with aging." Recommendations on protein dosing, distribution, and the sarcopenic obesity management model.</span>
+      </li>
+      <li>
+        <span class="source-num">8</span>
+        <span><strong>NIH PMC — Nutrients (2020)</strong> — "Amount of Protein Required to Improve Muscle Mass in Older Adults." Found that increased protein intake above 0.54 g/kg/day was positively associated with muscle mass changes in older men.</span>
+      </li>
+      <li>
+        <span class="source-num">9</span>
+        <span><strong>NIH PMC — Nutrients (2016)</strong> — "Protein Consumption and the Elderly: What Is the Optimal Level of Intake?" Found optimal per-meal dose is ~0.40 g/kg (~35g) in elderly adults to maximize muscle protein synthesis.</span>
+      </li>
+      <li>
+        <span class="source-num">10</span>
+        <span><strong>Stanford Lifestyle Medicine</strong> — "Protein Needs for Adults 50+." Dr. Oppezzo research on anabolic resistance in 70-year-old men and the need for 40g protein per meal. lifestylemedicine.stanford.edu</span>
+      </li>
+      <li>
+        <span class="source-num">11</span>
+        <span><strong>UCLA Health</strong> — "How much protein do you really need?" Dietitian guidance on protein ranges for active older adults: 1.2–2.0 g/kg/day. uclahealth.org</span>
+      </li>
+      <li>
+        <span class="source-num">12</span>
+        <span><strong>Harvard Health</strong> — "Muscle loss and protein needs in older adults." Covers whey protein superiority vs. plant-based options, distribution of intake, and safety considerations. health.harvard.edu</span>
+      </li>
+      <li>
+        <span class="source-num">13</span>
+        <span><strong>Cleveland Clinic</strong> — "Visceral Fat: What It Is & How It Affects You." Clinical overview of visceral fat biology and health risks. my.clevelandclinic.org</span>
+      </li>
+    </ul>
+  </div>
+
+</div><!-- end content-wrapper -->
+
+<footer>
+  <p>This guide is for educational purposes only and does not constitute medical advice. Always consult your physician before starting a new exercise or nutrition program.</p>
+</footer>
+
+<script>
+  function showTab(id, btn) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    btn.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function toggleMeal(id) {
+    const el = document.getElementById(id);
+    el.classList.toggle('open');
+  }
+
+  function changeFontSize(delta) {
+    const current = parseInt(window.getComputedStyle(document.body).fontSize);
+    const newSize = Math.max(16, Math.min(28, current + delta));
+    document.body.style.fontSize = newSize + 'px';
+  }
+
+  function calcProtein() {
+    const lbs = parseFloat(document.getElementById('weight-lbs').value);
+    const factor = parseFloat(document.getElementById('activity-level').value);
+    if (!lbs || lbs < 80 || lbs > 400) {
+      alert('Please enter a valid weight in pounds (80–400).');
+      return;
+    }
+    const kg = lbs / 2.2046;
+    const low = Math.round(kg * factor);
+    const high = Math.round(kg * (factor + 0.2));
+    const perMeal = Math.round((low + high) / 2 / 3);
+    const el = document.getElementById('protein-result');
+    document.getElementById('protein-result-text').innerHTML =
+      `For a <strong>${lbs} lb (${kg.toFixed(0)} kg)</strong> active man at 70+:<br><br>
+      🎯 <strong>Daily protein target: ${low}–${high}g</strong><br>
+      🍽️ <strong>Per meal target: ~${perMeal}g</strong> (3 meals/day)<br><br>
+      Spread across breakfast, lunch, and dinner. Use a protein shake post-workout to hit your targets on gym days.`;
+    el.style.display = 'block';
+  }
+
+  function assessMeasurements() {
+    const waist = parseFloat(document.getElementById('waist').value);
+    const weight = parseFloat(document.getElementById('bodyweight').value);
+    if (!waist || !weight) { alert('Please enter both waist and weight.'); return; }
+    let waistMsg = '';
+    if (waist > 40) {
+      waistMsg = `⚠️ Your waist of <strong>${waist}"</strong> is above the 40" threshold associated with elevated visceral fat risk in men. Reducing to under 40" is a meaningful health goal.`;
+    } else if (waist > 37) {
+      waistMsg = `📊 Your waist of <strong>${waist}"</strong> is in the moderate zone. Continuing to reduce toward 35–37" would further lower visceral fat risk.`;
+    } else {
+      waistMsg = `✅ Your waist of <strong>${waist}"</strong> is in a healthy range for men. Focus on maintaining this while building muscle and improving fitness.`;
+    }
+    document.getElementById('measure-result-text').innerHTML =
+      `${waistMsg}<br><br>
+      Keep measuring weekly at the same time (morning, before eating). A reduction of 0.5–1" per month is excellent progress.`;
+    document.getElementById('measure-result').style.display = 'block';
+  }
+</script>
+</body>
+</html>
